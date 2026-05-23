@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    font-size: 35px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* Hero Section */
+.hero{
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2{
+    font-size: 40px;
+}
+
+.hero p{
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.hero button{
+    background: white;
+    color: #0077ff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.hero button:hover{
+    background: lightgray;
+}
+
+/* About Section */
+.about{
+    text-align: center;
+    padding: 50px;
+    background: white;
+}
+
+.about h2{
+    margin-bottom: 15px;
+}
+
+/* Services Section */
+.services{
+    text-align: center;
+    padding: 50px;
+}
+
+.service-box{
+    background: white;
+    width: 250px;
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px gray;
+}
+
+
+.
+
+
+/* Contact Section */
+.contact{
+    text-align: center;
+    padding: 50px;
+}
+
+form{
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button{
+    background: #0077ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkblue;
+}
+
+/* Footer */
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
